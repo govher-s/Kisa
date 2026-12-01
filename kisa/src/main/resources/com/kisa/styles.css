@@ -1,0 +1,231 @@
+.root {
+    -kisa-accent: #f0532a;
+    -kisa-text: #1f1f1f;
+    -kisa-muted: #8a8a8a;
+    -fx-font-family: "Inter", "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: -kisa-text;
+}
+
+.main {
+    -fx-background-color: #f5f3ef;
+    -fx-padding: 18 18 20 18;
+}
+
+/* Header */
+.header-day, .header-month, .header-date {
+    -fx-font-weight: bold;
+    -fx-text-fill: -kisa-text;
+}
+.header-day { -fx-font-size: 22px; }
+.header-month { -fx-font-size: 20px; }
+.header-date { -fx-font-size: 30px; }
+
+.calendar-toggle {
+    -fx-text-fill: #8b6cf6;
+    -fx-font-size: 15px;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+    -fx-underline: false;
+}
+.calendar-toggle:hover { -fx-underline: true; }
+.calendar-toggle:visited { -fx-text-fill: #8b6cf6; }
+
+.mood-label {
+    -fx-text-fill: -kisa-muted;
+    -fx-font-size: 11px;
+}
+
+/* Calendar card */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 12 10 12 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 12, 0, 0, 3);
+}
+
+.month-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #444;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #999;
+    -fx-font-size: 16px;
+    -fx-padding: 0 8 0 8;
+    -fx-cursor: hand;
+}
+.nav-button:hover { -fx-text-fill: -kisa-text; }
+
+.weekday-label {
+    -fx-text-fill: #aaa;
+    -fx-font-size: 10px;
+}
+
+.day-cell { -fx-cursor: hand; }
+
+.day-number {
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+    -fx-alignment: center;
+    -fx-background-radius: 15;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333;
+}
+.day-cell:hover .day-number { -fx-background-color: #f1efeb; }
+.day-number.today {
+    -fx-border-color: -kisa-accent;
+    -fx-border-radius: 15;
+}
+.day-number.selected, .day-cell:hover .day-number.selected {
+    -fx-background-color: -kisa-accent;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.task-dot {
+    -fx-min-width: 5;
+    -fx-min-height: 5;
+    -fx-max-width: 5;
+    -fx-max-height: 5;
+    -fx-background-color: -kisa-accent;
+    -fx-background-radius: 3;
+}
+
+/* Tasks */
+.section-title {
+    -fx-font-size: 13px;
+    -fx-text-fill: #444;
+}
+
+.task-scroll, .task-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-padding: 0;
+}
+
+.empty-label {
+    -fx-text-fill: -kisa-muted;
+    -fx-padding: 10 0 0 4;
+}
+
+.task-row {
+    -fx-padding: 12 14 12 12;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.task-row.high { -fx-background-color: #fde3e1; }
+.task-row.medium { -fx-background-color: #fdf1d8; }
+.task-row.low { -fx-background-color: #e3f4ea; }
+
+.task-row.high .flag { -fx-fill: #e5484d; }
+.task-row.medium .flag { -fx-fill: #f5b82e; }
+.task-row.low .flag { -fx-fill: #2fa36b; }
+
+.task-title {
+    -fx-font-size: 13px;
+    -fx-text-fill: -kisa-text;
+}
+.task-row.done .task-title { -fx-text-fill: -kisa-muted; }
+.task-row.done .task-title .text { -fx-strikethrough: true; }
+.task-row.done .flag { -fx-opacity: 0.4; }
+
+.task-row .check-box .box {
+    -fx-background-color: transparent;
+    -fx-border-color: #555;
+    -fx-border-width: 1.3;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 5;
+}
+.task-row .check-box:selected .box {
+    -fx-background-color: #555;
+}
+.task-row .check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+/* Add button */
+.add-button {
+    -fx-background-color: -kisa-accent;
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 24;
+    -fx-min-width: 48;
+    -fx-min-height: 48;
+    -fx-max-width: 48;
+    -fx-max-height: 48;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(240, 83, 42, 0.35), 10, 0, 0, 3);
+}
+.add-button:hover { -fx-background-color: derive(-kisa-accent, -10%); }
+
+/* Task time & overdue */
+.task-time {
+    -fx-font-size: 11px;
+    -fx-text-fill: #666;
+}
+.task-row.overdue .task-time {
+    -fx-text-fill: #c62828;
+    -fx-font-weight: bold;
+}
+.task-row.overdue {
+    -fx-border-color: #e5484d;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+}
+.task-row.done .task-time { -fx-text-fill: -kisa-muted; }
+
+.time-colon {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* On-screen messages */
+.toast-layer {
+    -fx-padding: 16 16 0 16;
+}
+.toast {
+    -fx-padding: 12 16 12 16;
+    -fx-background-radius: 10;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 12, 0, 0, 3);
+}
+.toast-success { -fx-background-color: #2fa36b; }
+
+/* Always-on-top desktop alerts */
+.desktop-alert {
+    -fx-padding: 14 16 12 16;
+    -fx-cursor: hand;
+    -fx-border-width: 0 0 0 6;
+}
+.desktop-alert.alert-reminder {
+    -fx-background-color: #fff4dc;
+    -fx-border-color: #f5b82e;
+}
+.desktop-alert.alert-overdue {
+    -fx-background-color: #fde3e1;
+    -fx-border-color: #e5484d;
+}
+.alert-heading {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+.alert-reminder .alert-heading { -fx-text-fill: #a86b00; }
+.alert-overdue .alert-heading { -fx-text-fill: #c62828; }
+.alert-message {
+    -fx-font-size: 13px;
+    -fx-text-fill: -kisa-text;
+}
+.alert-hint {
+    -fx-font-size: 10px;
+    -fx-text-fill: -kisa-muted;
+    -fx-padding: 4 0 0 0;
+}
