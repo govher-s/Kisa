@@ -1,4 +1,9 @@
 target/
+dist/
 .idea/
 *.iml
 .vscode/
+
+.fake
+*.zip
+kisa/docs/report/
