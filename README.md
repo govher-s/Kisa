@@ -1,4 +1,4 @@
-<p align="center"><img src="packaging/kisa.png" width="120" alt="Kisa icon"></p>
+<p align="center"><img src="kisa/packaging/kisa.png" width="120" alt="Kisa icon"></p>
 
 # Kisa: a task planner with a cat that keeps you on time
 
@@ -30,7 +30,7 @@ but those were not tested.
 
 ## Dependencies
 
-Declared in [`pom.xml`](pom.xml) and downloaded automatically by Maven:
+Declared in [`kisa/pom.xml`](kisa/pom.xml) and downloaded automatically by Maven:
 
 | Library | Version | Purpose |
 |---|---|---|
@@ -56,6 +56,8 @@ mvn -version
 - *Windows:* install a JDK 21 (e.g. Eclipse Temurin) and Maven, and add both to `PATH`.
 
 ## How to run
+
+Run all commands below inside the `kisa/` folder (`cd kisa`).
 
 ### Option 1: run from source (quickest)
 ```bash
@@ -92,7 +94,7 @@ reminder and red overdue alerts appear straight away. `tools/demo.sh --screensho
 mvn test
 ```
 Expected result: `Tests run: 14, Failures: 0, Errors: 0`. Sample output is in
-[`test-results/`](test-results/) in the submission ZIP.
+`test-results/` in the submission ZIP.
 
 ## How to use
 
